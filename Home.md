@@ -23,6 +23,22 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
 |9| Do you want the dispenser to be transparent?|Yes|Objective|
 |10|How much quantity it must dispense?||Constraint|
 
+1.3 Identifying Client's Objectives
+
+ Step 1 : Prepare a list of design objectives
+
+                                             Table 3: Objectives identified
+|Sl.No| Objectives|
+|-----|-----------|
+|1|Machine should be automatic|
+|2|Machine should be portable|
+|3|Machine should be user friendly|
+|4|Machine should dispense sanitizer|
+|5|Machine should be as compact as possible|
+|6|Machine should be made up of plastic|
+|7|Machine's body should be transparent|
+
+
 
 
 
