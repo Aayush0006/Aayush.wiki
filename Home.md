@@ -39,7 +39,9 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
 |7|Machine's body should be transparent|
 
 1.4 Identify Constraints
+
 Step 1 : Prepare a list of design constraints
+
                                              Table 4 : Constraints Identified
 |Sl.No|Constraints|
 |-----|-----------|
@@ -48,6 +50,17 @@ Step 1 : Prepare a list of design constraints
 |3|Machine should dispense the sanitizer under three seconds|
 |4|Machine should cost less than four thousand rupees|
 
+1.5 Establish Functions
+
+Step 1 : Prepae a list of design functions
+
+                                             Table 5 : Functions Identified
+|Sl.No|Functions|
+|-----|---------|
+|1|Dispense the sanitizer when hands are placed under the nozzle|
+|2|Stop dispensing the sanitizer when the hands are removed away from the nozzle|
+|3|Should indicate when the level of sanitizer is low|
+|4|Should indicate after dispensing the sanitizer|
 
 
 
