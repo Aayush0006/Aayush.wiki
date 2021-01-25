@@ -28,7 +28,7 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
  Step 1 : Prepare a list of design objectives
 
                                              Table 3: Objectives identified
-|Sl.No| Objectives|
+|Sl.No|Objectives|
 |-----|-----------|
 |1|Machine should be automatic|
 |2|Machine should be portable|
@@ -37,6 +37,16 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
 |5|Machine should be as compact as possible|
 |6|Machine should be made up of plastic|
 |7|Machine's body should be transparent|
+
+1.4 Identify Constraints
+Step 1 : Prepare a list of design constraints
+                                             Table 4 : Constraints Identified
+|Sl.No|Constraints|
+|-----|-----------|
+|1|Machine should be less weighed|
+|2|Machine should store 500ml of sanitizer|
+|3|Machine should dispense the sanitizer under three seconds|
+|4|Machine should cost less than four thousand rupees|
 
 
 
