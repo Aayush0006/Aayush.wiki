@@ -21,7 +21,9 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
 |7|Do you need low level indicator?|Yes|Function|
 |8|Do you want the dispenser to indicate after dispensing?|Yes|Function|
 |9| Do you want the dispenser to be transparent?|Yes|Objective|
-|10|How much quantity it must dispense?||Constraint|
+|10|How much quantity it must dispense at once?||Constraint|
+
+
 
 1.3 Identifying Client's Objectives
 
