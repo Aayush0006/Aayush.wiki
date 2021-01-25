@@ -7,4 +7,18 @@ Since the outbreak of COVID-19 virus, sanitizers are in great demand. Due to the
 ### INTRODUCTION
 An automatic semi solid dispenser is a device that dispenses a certain amount of any semi solid liquid such as liquid soap, ketchup, sanitizer, toothpaste etc... Our device is designed to store sanitizer, it is designed to dispense some controlled amount of sanitizer. This device is an infrared motion sensor based dispenser. It has touch-less operation which reduces human effort. They are often used in conjunction with automatic faucets in malls, restaurants, public washrooms, educational institutions etc... It is functioned to conserve the amount of sanitizer used and stem infectious disease transmission.
 
+|Slno|Questions|Answer|Objective/Constrain/Function|
+|----|---------|------|----------------------------|
+|1|How much liquid you want to store?|500ml|Constraint|
+|2|Which liquid you want to dispense?|Sanitizer|Objective|
+|3|What is the required size?|As compact as possible|Objective|
+|4|What is the budget?| Under Rs4000|Constraint|
+|5|Which material should be used to manufacture the dispenser?|Plastic|Objective|
+|6|How long does it take to dispense?|3 seconds|Constraint|
+|7|Do you need low level indicator?|Yes|Function|
+|8|Do you want the dispenser to indicate after dispensing?|Yes|Function|
+|9| Do you want the dispenser to be transparent?|Yes|Objective|
+|10|How much quantity it much dispense?||Constrain|
+
+
 
