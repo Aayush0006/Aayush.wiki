@@ -55,7 +55,7 @@ Step 1 : Prepare a list of design constraints
 |3|Machine should dispense the sanitizer under three seconds|
 |4|Machine should cost less than four thousand rupees|
 
-Problem defintion version 1.2 :
+### Problem defintion version 1.2 :
 Design an automatic semi-solid dispensing machine,which is light,store 500ml of sanitizer,dispense the sanitizer under three seconds and cost less than four thousand rupees.
 
 ### 1.5 Establish Functions
