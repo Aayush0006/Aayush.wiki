@@ -1,4 +1,4 @@
-#  1 : PROBLEM DEFINITION 
+#  1. PROBLEM DEFINITION 
 
 ## NEED STATEMENT : 
 Since the outbreak of COVID-19 virus, sanitizers are in great demand. Due to the implementation of Unlock 2.0 malls are in need of an automatic device to dispense sanitizer. Design a low-cost solution for the same.
