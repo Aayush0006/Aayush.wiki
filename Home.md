@@ -41,7 +41,7 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
 |7|Machine's body should be transparent|
 
 ### Problem defintion version 1.1 : 
-Design an automatic semi-solid dispensing machine,which is user-friendly,portable,compact and trasnparent.
+Design an automatic semi-solid dispensing machine which is user-friendly,portable,compact and trasnparent.
 
 ### 1.4 Identify Constraints
 
