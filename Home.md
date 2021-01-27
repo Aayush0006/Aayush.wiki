@@ -40,7 +40,7 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
 |6|Machine should be made up of plastic|
 |7|Machine's body should be transparent|
 
-1.4 Identify Constraints
+### 1.4 Identify Constraints
 
 Step 1 : Prepare a list of design constraints
 
