@@ -40,6 +40,9 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
 |6|Machine should be made up of plastic|
 |7|Machine's body should be transparent|
 
+### Problem defintion version 1.1 : 
+Design an automatic semi-solid dispensing machine,which is user-friendly,portable,compact and trasnparent.
+
 ### 1.4 Identify Constraints
 
 Step 1 : Prepare a list of design constraints
@@ -47,10 +50,13 @@ Step 1 : Prepare a list of design constraints
                                              Table 4 : Constraints Identified
 |Sl.No|Constraints|
 |-----|-----------|
-|1|Machine should be less weighed|
+|1|Machine should be light|
 |2|Machine should store 500ml of sanitizer|
 |3|Machine should dispense the sanitizer under three seconds|
 |4|Machine should cost less than four thousand rupees|
+
+Problem defintion version 1.2 :
+Design an automatic semi-solid dispensing machine,which is light,store 500ml of sanitizer,dispense the sanitizer under three seconds and cost less than four thousand rupees.
 
 ### 1.5 Establish Functions
 
