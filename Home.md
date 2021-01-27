@@ -25,7 +25,7 @@ An automatic semi solid dispenser is a device that dispenses a certain amount of
 
 
 
-1.3 Identifying Client's Objectives
+### 1.3 Identifying Client's Objectives
 
  Step 1 : Prepare a list of design objectives
 
