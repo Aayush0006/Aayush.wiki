@@ -54,7 +54,7 @@ Step 1 : Prepare a list of design constraints
 
 ### 1.5 Establish Functions
 
-Step 1 : Prepae a list of design functions
+Step 1 : Prepare a list of design functions
 
                                              Table 5 : Functions Identified
 |Sl.No|Functions|
