@@ -52,7 +52,7 @@ Step 1 : Prepare a list of design constraints
 |3|Machine should dispense the sanitizer under three seconds|
 |4|Machine should cost less than four thousand rupees|
 
-1.5 Establish Functions
+### 1.5 Establish Functions
 
 Step 1 : Prepae a list of design functions
 
