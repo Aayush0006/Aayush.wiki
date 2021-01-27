@@ -67,8 +67,11 @@ Step 1 : Prepare a list of design functions
 |-----|---------|
 |1|Dispense the sanitizer when hands are placed under the nozzle|
 |2|Stop dispensing the sanitizer when the hands are removed away from the nozzle|
-|3|Should indicate when the level of sanitizer is low|
+|3|Should show when the level of sanitizer is low|
 |4|Should indicate after dispensing the sanitizer|
+
+### Problem Defintion version 1.3:
+Design an automatic semi-solid dispensing machine which is able to dispense the sanitizer when hands are placed under the nozzle,stop dispensing the sanitizer when hands are removed away from the nozzle,show when the level of sanitizer is low and indicate after dispensing the sanitizer. 
 
 
 
